@@ -179,7 +179,7 @@ document.getElementById('open').textContent=o?'Ouvert en ce moment':(h[1]&&m<720
 
 if(CFG.email){var a=document.getElementById('mail');a.href='mailto:'+CFG.email;document.getElementById('mailt').textContent=CFG.email}
 var so=[["Facebook",CFG.facebook],["Instagram",CFG.instagram]].filter(function(s){return s[1]});
-document.getElementById('soc').innerHTML=so.length?so.map(function(s){return'<a href="'+s[1]+'" target="_blank" rel="noopener">'+s[0]+'</a>'}).join(''):'<a href="https://www.facebook.com/search/top?q=L%E2%80%99Ardoise%20restaurant%20Charleville-M%C3%A9zi%C3%A8res" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/explore/search/keyword/?q=ardoise%20charleville" target="_blank" rel="noopener">Instagram</a>';
+document.getElementById('soc').innerHTML=so.length?so.map(function(s){return'<a href="'+s[1]+'" target="_blank" rel="noopener">'+s[0]+'</a>'}).join(''):'<a href="https://www.facebook.com/profile.php?id=61579226038022" target="_blank" rel="noopener">Facebook</a><a href="" target="_blank" rel="noopener">Instagram</a>';
 
 var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);[].forEach.call(x.target.querySelectorAll('[data-n]'),cnt)}})},{threshold:.15});
 [].forEach.call(document.querySelectorAll('.rv'),function(n){io.observe(n)});
